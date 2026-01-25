@@ -19,13 +19,15 @@
 ## Установка и запуск проекта
 
 Клонировать репозиторий:    
-`git clone https://github.com/Skorozhenko/SHIFT-Java.git`   
+
+    git clone https://github.com/Skorozhenko/SHIFT-Java.git  
 
 Создать и заполнить входные файлы `in1.txt` и `in2.txt` данными.
 
-Созбрать и запустить:  
-`mvn clean package`     
-`java -jar target/SHIFT-Java-1.0-SNAPSHOT.jar -f -p sample- in1.txt in2.txt`
+Собрать и запустить:  
+
+    mvn clean package  
+    java -jar target/SHIFT-Java-1.0-SNAPSHOT.jar -f -p sample- in1.txt in2.txt
 
 ---
 
